@@ -19,14 +19,14 @@ Working on enterprise-scale data solutions and AI-driven projects, collaborating
 
 Co-founded an AI consulting initiative helping small and medium-sized businesses implement AI solutions and automate business processes.
 
-- **Real Estate**: Built an email management platform with AI-powered decision-making.
-- **Legal Tech**: Built an HR chatbot in Microsoft Teams using RAG and an OCR pipeline processing 7,000+ sensitive documents/month.
+- **Real Estate (Property Management)**: Built an email management platform with AI-powered decision-making.
+- **Legal**: Built an HR chatbot in Microsoft Teams using RAG and an OCR pipeline processing 7,000+ sensitive documents/month.
 
 **Co-Founder & AI Engineer — Livea (AI Ticketing System)** *(Dec 2025 - Mar 2026)*
 
 Co-founded and developed an AI-powered incident management system for real estate operations, automating ticket creation, routing, and lifecycle tracking through conversational interfaces.
 
-- Designed an end-to-end workflow to structure incoming requests, store information in a database, and manage ticket states (open, in progress, closed).
+- Designed an end-to-end workflow to structure incoming requests, store information in a database, and manage ticket states.
 - Built a conversational WhatsApp-based interface to automate customer support and operational issue handling.
 
 **Sales Data Engineer Intern @ Lawwwing** *(Jan 2025 - Jul 2025)*
